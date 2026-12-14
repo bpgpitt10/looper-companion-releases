@@ -1,13 +1,14 @@
 {
-  "importantRelease": "1.2.1",
-  "bugFix": "Auto Aim on dull or shaded courses.",
-  "sha256": "f68cd439d0ad6aadb963a756b6160f7a06b5c5223c30578d2246495fab5ad9bf",
-  "notes": "Companion 1.2.1: Auto Aim by where the dots sit, voice for wedge flights (#240)",
-  "url": "https://github.com/bpgpitt10/looper-companion-releases/releases/download/v1.2.1/LooperCompanionSetup.exe",
-  "feature": "Your caddie listens now. Say \"Looper, three wood\" or \"Looper, arm the flop\" and GSPro is aimed for you, from the tee to a 20 yard chip.",
-  "publishedAt": "2026-11-23T20:50:51Z",
+  "source": "nova-v0@9fab7f2868feeefa1fe94d3e51b72493102320f6",
+  "release": "1.3.0",
+  "importantRelease": "1.3.0",
+  "feature": null,
+  "bugFix": null,
+  "sha256": "c86986a1a5710f951b03b7c8c365705e71deff2281aea37c55bcbc2c0404de18",
+  "url": "https://github.com/bpgpitt10/looper-companion-releases/releases/download/v1.3.0/LooperCompanionSetup.exe",
+  "publishedAt": "2026-12-14T03:45:36Z",
+  "notes": "Adds Muni Golf (experimental): Live Caddie, rounds and Practice Range beside Muni Golf. Voice commands use Muni's own keys. GSPro play is unchanged.",
   "minRelease": "1.0.0",
-  "sizeBytes": 150102486,
-  "source": "nova-v0@01ed3b5e4784832df5ca456ed7b40687409bb47a",
-  "release": "1.2.1"
+  "sizeBytes": 151173132,
+  "experimental": "Looper now works beside Muni Golf. It is still being tested and may change, and Muni's ball flight and rollout are still being tuned. Muni Golf needs this companion; GSPro play is unchanged. Later reminds you next visit; Skip waits until Muni is final."
 }
