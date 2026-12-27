@@ -1,14 +1,14 @@
 {
-  "url": "https://github.com/bpgpitt10/looper-companion-releases/releases/download/v1.4.0/LooperCompanionSetup.exe",
-  "minRelease": "1.0.0",
-  "feature": "Looper can say its pick out loud (experimental, off until you pick a voice in Settings). On-course practice reads GSPro's yardage (experimental).",
-  "importantRelease": "1.4.0",
+  "release": "1.4.1",
+  "sha256": "4e57f1b52252df9e1914eaeddcdf2ebbf3b873b543271851fe62f71316f1e97a",
   "experimental": null,
-  "publishedAt": "2026-12-26T22:24:20Z",
-  "release": "1.4.0",
-  "notes": "Looper Companion 1.4.0: Looper can say its pick out loud, take voice commands on the range, and caddie for on-course practice (#461)",
-  "sizeBytes": 203907963,
-  "sha256": "c852c9e491cec0e0193fa632a9a207d9a050c88e6b935b0e28e0d5be3d993d87",
-  "source": "nova-v0@12b8ffe07e67606f2baad1b890d21c56462cf58c",
-  "bugFix": "Calm wind (0 mph) is now read from GSPro's screen."
+  "importantRelease": "1.4.0",
+  "publishedAt": "2026-12-27T23:40:58Z",
+  "minRelease": "1.0.0",
+  "url": "https://github.com/bpgpitt10/looper-companion-releases/releases/download/v1.4.1/LooperCompanionSetup.exe",
+  "sizeBytes": 203914211,
+  "notes": "Companion 1.4.1: big GSPro windows, courses on another drive, Auto Aim on practice chips (#469)",
+  "bugFix": "Calm wind (0 mph) is now read from GSPro's screen.",
+  "feature": "Looper can say its pick out loud (experimental, off until you pick a voice in Settings). On-course practice reads GSPro's yardage (experimental).",
+  "source": "nova-v0@4ce83ddf92d67cc4961f0980ca6d615a9ffbb333"
 }
